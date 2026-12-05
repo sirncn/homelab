@@ -84,7 +84,7 @@ services:
       - internet
     restart: unless-stopped
   mylar3:
-    image: lscr.io/linuxserver/mylar3:latest@sha256:886f4517177932900d7626e8673f091d09686b4cda9b55cf529dfc363a2d7a8b
+    image: lscr.io/linuxserver/mylar3:latest@sha256:18c067e6fc1f863956c42af34db87d731184510953020a7dec30141abfa25b01
     container_name: mylar3
     environment:
       - PUID=$ARR_STACK_PUID
